@@ -1,5 +1,11 @@
 # VAPT Hardening Kit — PHP / Apache Reference Remediation Pack
 
+
+<!-- gkh-badges -->
+[![CI](https://github.com/Zselyka/vapt-hardening-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/Zselyka/vapt-hardening-kit/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/Zselyka/vapt-hardening-kit?style=flat-square&color=1F4E79)](https://github.com/Zselyka/vapt-hardening-kit/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-374151.svg?style=flat-square)](./LICENSE) ![PHP](https://img.shields.io/badge/PHP-8.1%2B%20%7C%20Apache%202.4-4F5D95?style=flat-square) [![Writeup](https://img.shields.io/badge/Case%20Study-khgan.com-1F4E79?style=flat-square)](https://khgan.com/writing/vapt-web-app-security-audit/)
+
+> **Companion Technical Case Study**: [Grey-Box Web VAPT & Hardening Writeup](https://khgan.com/writing/vapt-web-app-security-audit/) · **Security Policy**: [`SECURITY.md`](./SECURITY.md)
+
 This reference remediation kit converts every confirmed vulnerability (**V1–V8** plus automated infrastructure findings **M1–M3**) from a grey-box/white-box VAPT assessment of a legacy PHP/MySQL Inventory Management System into concrete, zero-dependency PHP 8.1+, Apache 2.4, and Python 3 regression controls.
 
 > **Scope Note**: Designed as a drop-in hardening blueprint for legacy LAMP applications verified inside an isolated RFC 1918 laboratory network. All secrets, hostnames, and database credentials are parameterized via environment variables—zero hardcoded credentials exist in this kit.
